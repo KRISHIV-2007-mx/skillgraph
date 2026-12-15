@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: #0b0b0f;
+  background-image:
+    radial-gradient(circle at 85% 10%, rgba(140, 20, 40, 0.35), transparent 55%),
+    radial-gradient(circle at 15% 90%, rgba(233, 180, 76, 0.08), transparent 45%);
+  background-attachment: fixed;
+  color: #f4f4f6;
+  min-height: 100vh;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  backdrop-filter: blur(16px);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #e9b44c 0%, #f6d27a 100%);
+}
+
+@keyframes flowDash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.animate-edge-flow {
+  stroke-dasharray: 6 6;
+  animation: flowDash 1.4s linear infinite;
+}
+
+/* Accessible keyboard focus ring */
+:focus-visible {
+  outline: 2px solid #e9b44c;
+  outline-offset: 2px;
+}
+
+/* Custom subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(233, 180, 76, 0.45);
+}
+
+/* Override React Flow dark controls */
+.react-flow__controls {
+  background: #14141a !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+.react-flow__controls-button {
+  background: transparent !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  fill: #f4f4f6 !important;
+}
+.react-flow__controls-button:hover {
+  background: rgba(233, 180, 76, 0.15) !important;
+}

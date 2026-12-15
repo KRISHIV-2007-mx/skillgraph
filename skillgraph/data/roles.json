@@ -1,0 +1,516 @@
+{
+  "version": 1,
+  "note": "Illustrative skill requirements for demo; not a real industry assessment.",
+  "status_thresholds": {
+    "strong": 70,
+    "intermediate": 50,
+    "needs_work": 15
+  },
+  "skills": [
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "programming",
+      "prerequisites": [],
+      "aliases": [
+        "py",
+        "python3"
+      ],
+      "resources": [
+        {
+          "title": "Search: Python tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Python+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "data_structures",
+      "name": "Data Structures",
+      "category": "programming",
+      "prerequisites": [
+        "python"
+      ],
+      "aliases": [
+        "dsa",
+        "algorithms"
+      ],
+      "resources": [
+        {
+          "title": "Search: Data Structures tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Data+Structures+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "networking",
+      "name": "Networking",
+      "category": "infrastructure",
+      "prerequisites": [],
+      "aliases": [
+        "tcp/ip",
+        "computer networks",
+        "cn"
+      ],
+      "resources": [
+        {
+          "title": "Search: Networking tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Networking+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "category": "infrastructure",
+      "prerequisites": [],
+      "aliases": [
+        "bash",
+        "unix",
+        "shell"
+      ],
+      "resources": [
+        {
+          "title": "Search: Linux tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Linux+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "web_security",
+      "name": "Web Security",
+      "category": "security",
+      "prerequisites": [
+        "networking"
+      ],
+      "aliases": [
+        "owasp",
+        "appsec"
+      ],
+      "resources": [
+        {
+          "title": "Search: Web Security tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Web+Security+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "siem",
+      "name": "SIEM tools",
+      "category": "security",
+      "prerequisites": [
+        "linux",
+        "networking"
+      ],
+      "aliases": [
+        "splunk",
+        "elk",
+        "log analysis",
+        "wazuh"
+      ],
+      "resources": [
+        {
+          "title": "Search: SIEM tools tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=SIEM+tools+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "pentest",
+      "name": "Penetration testing",
+      "category": "security",
+      "prerequisites": [
+        "networking",
+        "linux",
+        "python",
+        "web_security"
+      ],
+      "aliases": [
+        "pentesting",
+        "ethical hacking",
+        "pen testing"
+      ],
+      "resources": [
+        {
+          "title": "Search: Penetration testing tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Penetration+testing+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity",
+      "category": "security",
+      "prerequisites": [
+        "networking"
+      ],
+      "aliases": [
+        "infosec",
+        "security fundamentals"
+      ],
+      "resources": [
+        {
+          "title": "Search: Cybersecurity tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Cybersecurity+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud Computing",
+      "category": "infrastructure",
+      "prerequisites": [
+        "linux",
+        "networking"
+      ],
+      "aliases": [
+        "aws",
+        "gcp",
+        "azure"
+      ],
+      "resources": [
+        {
+          "title": "Search: Cloud Computing tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Cloud+Computing+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "web_dev",
+      "name": "Web Development",
+      "category": "programming",
+      "prerequisites": [],
+      "aliases": [
+        "html",
+        "css",
+        "javascript",
+        "react"
+      ],
+      "resources": [
+        {
+          "title": "Search: Web Development tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Web+Development+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "ml",
+      "name": "Machine Learning",
+      "category": "data",
+      "prerequisites": [
+        "python"
+      ],
+      "aliases": [
+        "ml",
+        "scikit-learn"
+      ],
+      "resources": [
+        {
+          "title": "Search: Machine Learning tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Machine+Learning+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "category": "data",
+      "prerequisites": [],
+      "aliases": [
+        "mysql",
+        "postgresql",
+        "databases"
+      ],
+      "resources": [
+        {
+          "title": "Search: SQL tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=SQL+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "name": "Statistics",
+      "category": "data",
+      "prerequisites": [],
+      "aliases": [
+        "stats",
+        "probability"
+      ],
+      "resources": [
+        {
+          "title": "Search: Statistics tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Statistics+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "data_viz",
+      "name": "Data Visualization",
+      "category": "data",
+      "prerequisites": [
+        "python"
+      ],
+      "aliases": [
+        "tableau",
+        "power bi",
+        "matplotlib"
+      ],
+      "resources": [
+        {
+          "title": "Search: Data Visualization tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Data+Visualization+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "pandas",
+      "name": "Pandas",
+      "category": "data",
+      "prerequisites": [
+        "python"
+      ],
+      "aliases": [
+        "numpy",
+        "data analysis"
+      ],
+      "resources": [
+        {
+          "title": "Search: Pandas tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Pandas+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "tools",
+      "prerequisites": [],
+      "aliases": [
+        "github",
+        "version control"
+      ],
+      "resources": [
+        {
+          "title": "Search: Git tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Git+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "apis",
+      "name": "REST APIs",
+      "category": "programming",
+      "prerequisites": [
+        "web_dev"
+      ],
+      "aliases": [
+        "rest",
+        "fastapi",
+        "flask",
+        "node"
+      ],
+      "resources": [
+        {
+          "title": "Search: REST APIs tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=REST+APIs+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "system_design",
+      "name": "System Design",
+      "category": "programming",
+      "prerequisites": [
+        "data_structures",
+        "networking",
+        "sql"
+      ],
+      "aliases": [
+        "hld",
+        "lld"
+      ],
+      "resources": [
+        {
+          "title": "Search: System Design tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=System+Design+tutorial"
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "name": "Testing",
+      "category": "tools",
+      "prerequisites": [
+        "python"
+      ],
+      "aliases": [
+        "unit testing",
+        "pytest",
+        "jest"
+      ],
+      "resources": [
+        {
+          "title": "Search: Testing tutorial for beginners",
+          "url": "https://www.youtube.com/results?search_query=Testing+tutorial"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "cybersecurity_analyst",
+      "name": "Cybersecurity Analyst",
+      "icon": "shield",
+      "description": "Monitor, detect and respond to security threats.",
+      "top_companies": [
+        "Google",
+        "Microsoft",
+        "AWS",
+        "Cisco",
+        "IBM"
+      ],
+      "required": [
+        {
+          "skill_id": "python",
+          "required": 60,
+          "weight": 2
+        },
+        {
+          "skill_id": "networking",
+          "required": 70,
+          "weight": 3
+        },
+        {
+          "skill_id": "linux",
+          "required": 70,
+          "weight": 3
+        },
+        {
+          "skill_id": "siem",
+          "required": 60,
+          "weight": 3
+        },
+        {
+          "skill_id": "pentest",
+          "required": 50,
+          "weight": 2
+        },
+        {
+          "skill_id": "web_security",
+          "required": 60,
+          "weight": 2
+        },
+        {
+          "skill_id": "cybersecurity",
+          "required": 70,
+          "weight": 3
+        },
+        {
+          "skill_id": "cloud",
+          "required": 40,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "software_developer",
+      "name": "Software Developer",
+      "icon": "code",
+      "description": "Design, build and ship software products.",
+      "top_companies": [
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Atlassian",
+        "Zoho"
+      ],
+      "required": [
+        {
+          "skill_id": "python",
+          "required": 70,
+          "weight": 3
+        },
+        {
+          "skill_id": "data_structures",
+          "required": 70,
+          "weight": 3
+        },
+        {
+          "skill_id": "web_dev",
+          "required": 60,
+          "weight": 2
+        },
+        {
+          "skill_id": "apis",
+          "required": 60,
+          "weight": 2
+        },
+        {
+          "skill_id": "sql",
+          "required": 60,
+          "weight": 2
+        },
+        {
+          "skill_id": "git",
+          "required": 70,
+          "weight": 2
+        },
+        {
+          "skill_id": "testing",
+          "required": 50,
+          "weight": 1
+        },
+        {
+          "skill_id": "system_design",
+          "required": 40,
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": "data_analyst",
+      "name": "Data Analyst",
+      "icon": "chart",
+      "description": "Turn data into decisions with analysis and visualisation.",
+      "top_companies": [
+        "Google",
+        "Amazon",
+        "Flipkart",
+        "Deloitte",
+        "Accenture"
+      ],
+      "required": [
+        {
+          "skill_id": "sql",
+          "required": 75,
+          "weight": 3
+        },
+        {
+          "skill_id": "python",
+          "required": 60,
+          "weight": 2
+        },
+        {
+          "skill_id": "pandas",
+          "required": 65,
+          "weight": 3
+        },
+        {
+          "skill_id": "statistics",
+          "required": 65,
+          "weight": 3
+        },
+        {
+          "skill_id": "data_viz",
+          "required": 65,
+          "weight": 2
+        },
+        {
+          "skill_id": "ml",
+          "required": 35,
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

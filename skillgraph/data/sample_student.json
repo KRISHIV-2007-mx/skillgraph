@@ -1,0 +1,63 @@
+{
+  "display_name": "Krishiv M",
+  "education": {
+    "degree": "B.E. Computer Science",
+    "year": 3,
+    "college": "Demo College"
+  },
+  "interests": [
+    "security",
+    "cloud"
+  ],
+  "target_role_id": "cybersecurity_analyst",
+  "skills": [
+    {
+      "name": "Python",
+      "level": 85
+    },
+    {
+      "name": "Data Structures",
+      "level": 70
+    },
+    {
+      "name": "Web Development",
+      "level": 65
+    },
+    {
+      "name": "Networking",
+      "level": 65
+    },
+    {
+      "name": "Cloud Computing",
+      "level": 50
+    },
+    {
+      "name": "Cybersecurity",
+      "level": 60
+    },
+    {
+      "name": "Machine Learning",
+      "level": 40
+    },
+    {
+      "name": "Linux",
+      "level": 30
+    },
+    {
+      "name": "Penetration testing",
+      "level": 15
+    },
+    {
+      "name": "SIEM tools",
+      "level": 10
+    }
+  ],
+  "streak": {
+    "current": 18
+  },
+  "achievements": [
+    "Quiz Master",
+    "Consistency",
+    "Goal Achiever"
+  ]
+}
